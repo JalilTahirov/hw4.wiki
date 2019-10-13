@@ -1,5 +1,5 @@
 # **HW4**
-
+[presentation](https://docs.google.com/presentation/d/1FTOTNaGvbTnq4yycbunDu57JdGlpr8niW2-inUxeeE0/edit#slide=id.p2)
 ***
 
 ## **Реализовать структуру данных, называемую ArrayList, которая хранит набор однотипных данных (чисел), поле size, и реализует следующие методы:**
